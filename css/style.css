@@ -52,12 +52,14 @@ nav {
     font-size: 1.2rem;
     color: var(--primary-text);
     transition: color 0.3s ease;
+    transition: font-weight 0.3s ease;
     padding: 10px 15px;
     border-radius: 10px;
 }
 
 .navbar a:hover {
     color: var(--primary-accent);
+    font-weight: 900;
 }
 
 .logo a {
@@ -326,7 +328,7 @@ nav {
 }
 
 .skill-cards h2 {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
     color: var(--primary-text);
     padding-bottom: 5px;
     border-bottom: var(--borders) 1px solid;
@@ -362,12 +364,78 @@ nav {
     justify-content: center;
     min-width: 80px;
     padding: 5px;
-    color: var(--secondary-text);
+    color: var(--primary-text);
     background-color: var(--elevated-surface);
     border: 1px var(--borders) solid;
     border-radius: 10px;
     font-size: 0.8rem;
 }
+
+.projects {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.projects h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: var(--primary-text);
+    margin-bottom: 20px;
+}
+
+.project-cards {
+    background-color: var(--elevated-surface);
+    padding: 20px;
+    border: 1px solid var(--borders);
+    border-radius: 10px;
+    width: 70vw;
+}
+
+.project-cards h2 {
+    color: var(--primary-text);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--borders);
+    font-size: 1.6rem;
+}
+
+.project-cards .subtitle {
+    font-size: 1rem;
+    color: var(--secondary-text);
+    margin-bottom: 40px;
+}
+
+.project-cards .description {
+    color: var(--primary-text);
+    margin-bottom: 40px;
+}
+.project-cards ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-cards a {
+    font-size: 0.8rem;
+    color: var(--primary-text);
+    background-color: var(--primary-accent);
+    display: inline-block;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s background-color ease;
+}
+
+.project-cards a:hover {
+    background-color: var(--secondary-accent);
+}
+
+
+
+
 
 @media (max-width: 768px) {
     .hero {
