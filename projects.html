@@ -1,70 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Muhammad Alliyan Fahad</title>
-    <link rel="stylesheet" href="css/style.css"> 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
-</head>
-<body>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
     <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">alliyan.dev</a>
+        </div>
 
-            <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="goals.html">Goals</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="interests.html">Interests</a></li>
+        </ul>
 
-                <!-- <aside>
-                    <button id="sidebar-btn">Sidebar</button>
-                </aside> -->
+        <a href="contact.html" class="nav-contact-btn">Contact Me</a>
+      </nav>
+    </header>
 
-                <div class="logo">
-                    <a href="index.html">alliyan.dev</a>
-                </div>
+    <main>
+      <section class="projects">
+        <h1>My Projects</h1>
 
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="education.html">Education</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+        <div class="project-cards-container">
+          <article class="project-cards">
+            <h2>Console-Art Generator</h2>
 
-                <button id="theme-btn">
-                    Switch Theme
-                </button>
-            </nav>
-           
-        </header>
+            <p class="subtitle">
+              C++ - Programming - Console-based Application
+            </p>
 
-        <body>
-            <section class="projects">
-                <h1>My Projects</h1>
-                <div class="project-cards">
-                    <h2>Console-art Generator</h2>
-                    <p class="subtitle">C++ - Programming - Console-based Application</p>
-                    <p class="description">An interactive console-based application for generating character-based artwork.</p>
-                    <ul>
-                    <a href="https://github.com/muhammadalliyanfahad/console-art-generator.git">Source Code &nbsp; &rarr;</a>
-                    </ul> 
-                </div>
+            <p class="description">
+              An interactive console-based application for generating
+              character-based artwork.
+            </p>
 
-                <div class="project-cards">
-                    <h2>Personal Portfolio Website</h2>
-                    <p class="subtitle">HTML - CSS - Javascript</p>
-                    <p class="description">A personal website built from scratch to present my work and technical journey.</p>
-                    <ul class="project-links">
-                    <a href="https://muhammadalliyanfahad.github.io">Live Demo &nbsp; &rarr;</a>
-                    <a href="https://github.com/muhammadalliyanfahad/muhammadalliyanfahad.github.io.git">Source Code &nbsp; &rarr;</a>
-                    </ul>    
-                </div> 
-            </section>
+            <ul class="project-links">
+              <li>
+                <a
+                  href="https://github.com/muhammadalliyanfahad/console-art-generator.git"
+                >
+                  Source Code &nbsp; &rarr;
+                </a>
+              </li>
+            </ul>
+          </article>
 
-        </body>
+          <article class="project-cards">
+            <h2>Personal Portfolio Website</h2>
 
-        <footer class="footer">
-                <p>&copy; 2026 Muhammad Alliyan Fahad. All rights reserved.</p>
-            </footer>
-</body>
+            <p class="subtitle">HTML - CSS - JavaScript</p>
+
+            <p class="description">
+              A personal website built from scratch to present my work and
+              technical journey.
+            </p>
+
+            <ul class="project-links">
+              <li>
+                <a href="https://muhammadalliyanfahad.github.io">
+                  Live Demo &nbsp; &rarr;
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://github.com/muhammadalliyanfahad/muhammadalliyanfahad.github.io.git"
+                >
+                  Source Code &nbsp; &rarr;
+                </a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Muhammad Alliyan Fahad. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
